@@ -131,6 +131,11 @@ text-decoration:none;
 font-size:clamp(18px,4vw,26px);
 font-weight:900;
 letter-spacing:1px;
+cursor:pointer;
+position:relative;
+z-index:10;
+-webkit-tap-highlight-color:transparent;
+touch-action:manipulation;
 }
 
 .tg{
@@ -178,17 +183,12 @@ min-height:72px;
 <main class="card">
 
 <h1>
-
-
 <span class="gold">𝐏𝐋𝐀𝐘 𝐁𝐎𝐘 𝐉𝐎𝐁 𝐀𝐋𝐋 𝐈𝐍𝐃𝐈𝐀</span>
-<br>
+</h1>
 
-<!-- PHOTO CHANGE HERE -->
+<!-- PHOTO -->
 <div class="ring">
-<img
-class="photo"
-src="profile.jpg"
-alt="Community Profile">
+<img class="photo" src="profile.jpg" alt="Community Profile">
 </div>
 
 <p class="members">
@@ -207,7 +207,7 @@ class="join"
 id="joinButton"
 href="https://t.me/+frkidjVAkRw4ZmQ1"
 target="_blank"
-rel="noopener">
+rel="noopener noreferrer">
 
 <span class="tg">➤</span>
 JOIN TELEGRAM
